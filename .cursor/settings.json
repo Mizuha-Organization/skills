@@ -1,0 +1,34 @@
+{
+  "plugins": {
+    "render": {
+      "enabled": true
+    },
+    "google-drive": {
+      "enabled": true
+    },
+    "lovable": {
+      "enabled": true
+    },
+    "composio": {
+      "enabled": true
+    },
+    "higgsfield": {
+      "enabled": true
+    },
+    "outlook": {
+      "enabled": true
+    },
+    "netlify-skills": {
+      "enabled": true
+    },
+    "auth0": {
+      "enabled": true
+    },
+    "canva": {
+      "enabled": true
+    },
+    "grok-voice": {
+      "enabled": true
+    }
+  }
+}
