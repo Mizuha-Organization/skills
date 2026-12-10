@@ -20,6 +20,9 @@ from scripts.package_skill import package_skill, should_exclude
         # evals is excluded only at the skill root
         ("my-skill/evals/evals.json", True),
         ("my-skill/references/evals/notes.md", False),
+        # tests is likewise excluded only at the skill root
+        ("my-skill/tests/test_x.py", True),
+        ("my-skill/scripts/tests/helper.py", False),
     ],
 )
 def test_should_exclude(path, expected):
@@ -35,6 +38,8 @@ def skill(tmp_path):
     (d / "scripts" / "run.py").write_text("print(1)\n")
     (d / "evals").mkdir()
     (d / "evals" / "evals.json").write_text("{}")
+    (d / "tests").mkdir()
+    (d / "tests" / "test_run.py").write_text("def test_x(): pass\n")
     (d / "__pycache__").mkdir()
     (d / "__pycache__" / "run.pyc").write_bytes(b"x")
     (d / ".DS_Store").write_bytes(b"x")
